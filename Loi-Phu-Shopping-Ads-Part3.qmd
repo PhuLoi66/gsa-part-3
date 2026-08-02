@@ -1,0 +1,46 @@
+---
+title: "Google Shopping Ads Certification Part 3: Certification Exam"
+author: "Phu Loi"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    toc-expand: true
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: flatly
+    code-fold: true
+    code-overflow: wrap
+    code-tools: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+## Introduction
+
+This is the final step in the individual Google Shopping Ads certification series. I completed the AI-Powered Shopping Ads Certification assessment through Google Skillshop, which covers product listings, retail-media strategy, Shopping campaign types, Performance Max, and measurement.
+
+## Proof of Completion
+
+![Google Skillshop credential page confirming the AI-Powered Shopping Ads Certification, issued to Khanh Loi](images/shopping-ads-certification-proof.png)
+
+## Final Application Summary
+
+The three most useful concepts from the certification process were the difference between Standard Shopping and Performance Max, the idea of promoting differentiated products before commodity products, and how measurement should tie back to the actual business goal rather than a generic conversion count. The Standard Shopping versus Performance Max distinction matters because it is not really about which one is better, it is about matching the tool to how mature the feed and conversion history actually are. The differentiated products idea came from the retail strategy module and became the backbone of our group's whole campaign concept. And the measurement piece reframed KPIs for me, instead of defaulting to click-through rate or conversion rate because that is what every dashboard shows, the certification pushed me to ask what a click or a conversion is actually standing in for.
+
+The certification directly shaped how I understood CPP Farm Store's omnichannel opportunity. Before this series, I thought of the store's problem as a marketing problem, better ads, more posts. The retail strategy and Performance Max modules reframed it as a discovery problem instead. CPP Farm Store has products with a real competitive moat, the campus grown citrus and strawberries nobody else can list, but almost no one outside campus can find the store online in the first place. That reframing is the reason our group's campaign plan and product feed both prioritize the CPP branded products first, since that is the one segment where the store is not competing on price against Sprouts or WinCo.
+
+Personally, I applied this in two concrete places. In the GP3 product feed, I wrote the retail media strategy section around the principle of promoting what only CPP Farm Store can sell before promoting what anyone can sell, which came straight out of the retail strategy module. In the GP4 campaign plan and the Shopping Ads Part 2 reflection, I used the campaign type module to argue for a narrower Standard Shopping campaign over Performance Max right now, since the store's feed and conversion history are not mature enough yet for Performance Max automation to have much to learn from.
+
+I now feel most confident discussing retail media prioritization professionally, specifically how a small or first-time advertiser should sequence which products to promote first based on where they actually have a competitive advantage, rather than promoting the whole catalog evenly. That is a genuinely useful framework outside of Google Shopping too, it applies to any retailer deciding where limited ad budget should go first.
+
+On my resume or LinkedIn, I would describe this as Google AI-Powered Shopping Ads Certified, with a short line noting hands on application to a real retail-media strategy and product feed for a university farm store client, which is more specific and more credible than just listing the certification name on its own.
+
+## Appendix
+
+GitHub Repository: *\[insert GitHub repo URL here\]*
+
+GitHub Pages (Published Report): *\[insert GitHub Pages URL here\]*
